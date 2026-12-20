@@ -1,6 +1,6 @@
 # Contributing to Havoc
 
-Thank you for your interest in contributing to **Havoc**, an open-source C++17 bitboard UCI chess engine! Whether you're fixing a bug, optimizing move generation, improving search/evaluation, or helping with documentation, your contributions are welcome.
+Thank you for your interest in contributing to **Havoc**, an open-source C++17 bitboard UCI chess engine! Whether you're fixing a bug, optimizing move generation, or improving search/evaluation, your contributions are welcome.
 
 ## Getting Started
 
