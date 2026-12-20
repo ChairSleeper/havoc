@@ -12,6 +12,8 @@ make
 Supports standard UCI (`uci`, `isready`, `position`, `go`, `quit`).
 
 ## Contributing
-1. Fork the repo and create a feature branch.
-2. Verify move generation changes with `perft` (Startpos & Kiwipete).
-3. Open a pull request.
+Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for build instructions, `perft` verification steps, and good first areas to work on.
+
+## Community & Website
+- **Website**: Static site in [`docs/`](docs/index.html) (ready for GitHub Pages / Vercel / Netlify)
+- **Discord**: [Join the Havoc Discord](https://discord.gg/2dyKDuSY7)
