@@ -16,4 +16,4 @@ Contributions are welcome! See [CONTRIBUTING.md](CONTRIBUTING.md) for build inst
 
 ## Community & Website
 - **Website**: Static site in [`docs/`](docs/index.html) (ready for GitHub Pages / Vercel / Netlify)
-- **Discord**: [Join the Havoc Discord](https://discord.gg/2dyKDuSY7)
+- **Discord**: [Join the Havoc Discord](https://discord.gg/myDXET893U)
