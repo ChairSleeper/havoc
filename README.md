@@ -1,7 +1,17 @@
-# Experimental Chess Engine
+# Havoc
 
-There is nothing more to it.
+An open-source C++17 bitboard UCI chess engine. Contributions are open.
 
-> **Update:** This project is now archived. Active development has moved to **[Havoc](https://github.com/ChairSleeper/havoc)** — a continuation of this engine, and **contributions are open**.
+## Build
+```bash
+make
+./havoc
+```
 
-## Please ignore the typo in the repo name!
+## UCI Commands
+Supports standard UCI (`uci`, `isready`, `position`, `go`, `quit`).
+
+## Contributing
+1. Fork the repo and create a feature branch.
+2. Verify move generation changes with `perft` (Startpos & Kiwipete).
+3. Open a pull request.

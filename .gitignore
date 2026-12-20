@@ -1,8 +1,5 @@
+havoc
+*.o
+a.out
+__pycache__/
 .DS_Store
-*.DS_Store
-source/move
-bridge.py
-web.html
-source/engine
-source/uci.cpp
-docs
